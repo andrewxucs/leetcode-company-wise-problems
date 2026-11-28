@@ -1,0 +1,47 @@
+name: Regenerate extension data
+
+# Rebuilds generated-data/ whenever the CSVs change, so merging/syncing upstream
+# updates into this fork is all you need to do - the extension picks the new
+# data up on its own within 24h.
+on:
+  push:
+    branches: [main]
+    paths: ["**/*.csv", "scripts/generate_data.py"]
+  schedule:
+    - cron: "0 6 * * 1"      # weekly: pull upstream changes into the fork (see sync step)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+
+      # Optional auto-sync from upstream (liquidslr). Skipped on pushes.
+      # A merge conflict-free fast-forward-ish merge; if it ever conflicts the job fails loudly.
+      - name: Merge upstream changes
+        if: github.event_name != 'push'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/liquidslr/leetcode-company-wise-problems.git
+          git fetch upstream
+          UP=$(git remote show upstream | sed -n 's/.*HEAD branch: //p')
+          git merge --no-edit -X theirs "upstream/${UP}"
+
+      - name: Generate data
+        run: python3 scripts/generate_data.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A generated-data
+          if git diff --cached --quiet; then echo "No data changes"; else
+            git commit -m "Regenerate extension data"
+            git push
+          fi
