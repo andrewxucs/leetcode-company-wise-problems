@@ -1,0 +1,4513 @@
+{
+  "source": "https://github.com/liquidslr/leetcode-company-wise-problems",
+  "attribution": "Dataset originally maintained by liquidslr.",
+  "companies": [
+    {
+      "name": "AMD",
+      "slug": "amd",
+      "file": "companies/amd.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 32
+    },
+    {
+      "name": "AQR Capital Management",
+      "slug": "aqr-capital-management",
+      "file": "companies/aqr-capital-management.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Accenture",
+      "slug": "accenture",
+      "file": "companies/accenture.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 204
+    },
+    {
+      "name": "Accolite",
+      "slug": "accolite",
+      "file": "companies/accolite.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 32
+    },
+    {
+      "name": "Acko",
+      "slug": "acko",
+      "file": "companies/acko.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Activision",
+      "slug": "activision",
+      "file": "companies/activision.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Adobe",
+      "slug": "adobe",
+      "file": "companies/adobe.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 275
+    },
+    {
+      "name": "Affirm",
+      "slug": "affirm",
+      "file": "companies/affirm.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 19
+    },
+    {
+      "name": "Agoda",
+      "slug": "agoda",
+      "file": "companies/agoda.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 84
+    },
+    {
+      "name": "Airbnb",
+      "slug": "airbnb",
+      "file": "companies/airbnb.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 100
+    },
+    {
+      "name": "Airbus SE",
+      "slug": "airbus-se",
+      "file": "companies/airbus-se.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Airtel",
+      "slug": "airtel",
+      "file": "companies/airtel.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Airwallex",
+      "slug": "airwallex",
+      "file": "companies/airwallex.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Akamai",
+      "slug": "akamai",
+      "file": "companies/akamai.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 25
+    },
+    {
+      "name": "Akuna Capital",
+      "slug": "akuna-capital",
+      "file": "companies/akuna-capital.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 25
+    },
+    {
+      "name": "Alibaba",
+      "slug": "alibaba",
+      "file": "companies/alibaba.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Altimetrik",
+      "slug": "altimetrik",
+      "file": "companies/altimetrik.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Amadeus",
+      "slug": "amadeus",
+      "file": "companies/amadeus.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Amazon",
+      "slug": "amazon",
+      "file": "companies/amazon.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4941
+    },
+    {
+      "name": "Amdocs",
+      "slug": "amdocs",
+      "file": "companies/amdocs.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "American Express",
+      "slug": "american-express",
+      "file": "companies/american-express.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 48
+    },
+    {
+      "name": "Analytics quotient",
+      "slug": "analytics-quotient",
+      "file": "companies/analytics-quotient.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Anduril",
+      "slug": "anduril",
+      "file": "companies/anduril.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 133
+    },
+    {
+      "name": "Aon",
+      "slug": "aon",
+      "file": "companies/aon.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Apollo.io",
+      "slug": "apollo-io",
+      "file": "companies/apollo-io.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "AppDynamics",
+      "slug": "appdynamics",
+      "file": "companies/appdynamics.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "AppFolio",
+      "slug": "appfolio",
+      "file": "companies/appfolio.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Apple",
+      "slug": "apple",
+      "file": "companies/apple.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 603
+    },
+    {
+      "name": "Applied Intuition",
+      "slug": "applied-intuition",
+      "file": "companies/applied-intuition.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Arcesium",
+      "slug": "arcesium",
+      "file": "companies/arcesium.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Arista Networks",
+      "slug": "arista-networks",
+      "file": "companies/arista-networks.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 72
+    },
+    {
+      "name": "Asana",
+      "slug": "asana",
+      "file": "companies/asana.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Atlassian",
+      "slug": "atlassian",
+      "file": "companies/atlassian.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 109
+    },
+    {
+      "name": "Attentive",
+      "slug": "attentive",
+      "file": "companies/attentive.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Audible",
+      "slug": "audible",
+      "file": "companies/audible.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Aurora",
+      "slug": "aurora",
+      "file": "companies/aurora.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 18
+    },
+    {
+      "name": "Autodesk",
+      "slug": "autodesk",
+      "file": "companies/autodesk.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 55
+    },
+    {
+      "name": "Avalara",
+      "slug": "avalara",
+      "file": "companies/avalara.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Avito",
+      "slug": "avito",
+      "file": "companies/avito.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 16
+    },
+    {
+      "name": "Axon",
+      "slug": "axon",
+      "file": "companies/axon.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 17
+    },
+    {
+      "name": "BNY Mellon",
+      "slug": "bny-mellon",
+      "file": "companies/bny-mellon.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 36
+    },
+    {
+      "name": "Baidu",
+      "slug": "baidu",
+      "file": "companies/baidu.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Bank of America",
+      "slug": "bank-of-america",
+      "file": "companies/bank-of-america.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Barclays",
+      "slug": "barclays",
+      "file": "companies/barclays.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 34
+    },
+    {
+      "name": "BitGo",
+      "slug": "bitgo",
+      "file": "companies/bitgo.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 25
+    },
+    {
+      "name": "BlackRock",
+      "slug": "blackrock",
+      "file": "companies/blackrock.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "BlackStone",
+      "slug": "blackstone",
+      "file": "companies/blackstone.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Bloomberg",
+      "slug": "bloomberg",
+      "file": "companies/bloomberg.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2917
+    },
+    {
+      "name": "Bolt",
+      "slug": "bolt",
+      "file": "companies/bolt.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Booking.com",
+      "slug": "booking-com",
+      "file": "companies/booking-com.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 31
+    },
+    {
+      "name": "Bosch",
+      "slug": "bosch",
+      "file": "companies/bosch.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Box",
+      "slug": "box",
+      "file": "companies/box.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Braze",
+      "slug": "braze",
+      "file": "companies/braze.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Bridgewater Associates",
+      "slug": "bridgewater-associates",
+      "file": "companies/bridgewater-associates.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "ByteDance",
+      "slug": "bytedance",
+      "file": "companies/bytedance.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 112
+    },
+    {
+      "name": "CARS24",
+      "slug": "cars24",
+      "file": "companies/cars24.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "CME Group",
+      "slug": "cme-group",
+      "file": "companies/cme-group.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "CRED",
+      "slug": "cred",
+      "file": "companies/cred.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "CVENT",
+      "slug": "cvent",
+      "file": "companies/cvent.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Cadence",
+      "slug": "cadence",
+      "file": "companies/cadence.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Canonical",
+      "slug": "canonical",
+      "file": "companies/canonical.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Capgemini",
+      "slug": "capgemini",
+      "file": "companies/capgemini.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 63
+    },
+    {
+      "name": "Capital One",
+      "slug": "capital-one",
+      "file": "companies/capital-one.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 135
+    },
+    {
+      "name": "Careem",
+      "slug": "careem",
+      "file": "companies/careem.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Cashfree",
+      "slug": "cashfree",
+      "file": "companies/cashfree.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Chewy",
+      "slug": "chewy",
+      "file": "companies/chewy.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Chime",
+      "slug": "chime",
+      "file": "companies/chime.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Cisco",
+      "slug": "cisco",
+      "file": "companies/cisco.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 140
+    },
+    {
+      "name": "Citadel",
+      "slug": "citadel",
+      "file": "companies/citadel.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 156
+    },
+    {
+      "name": "Citigroup",
+      "slug": "citigroup",
+      "file": "companies/citigroup.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "Citrix",
+      "slug": "citrix",
+      "file": "companies/citrix.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Clari",
+      "slug": "clari",
+      "file": "companies/clari.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Cleartrip",
+      "slug": "cleartrip",
+      "file": "companies/cleartrip.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Cloudera",
+      "slug": "cloudera",
+      "file": "companies/cloudera.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Cloudflare",
+      "slug": "cloudflare",
+      "file": "companies/cloudflare.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "Cognizant",
+      "slug": "cognizant",
+      "file": "companies/cognizant.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 100
+    },
+    {
+      "name": "Cohesity",
+      "slug": "cohesity",
+      "file": "companies/cohesity.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "file": "companies/coinbase.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Comcast",
+      "slug": "comcast",
+      "file": "companies/comcast.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Commvault",
+      "slug": "commvault",
+      "file": "companies/commvault.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Compass",
+      "slug": "compass",
+      "file": "companies/compass.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 17
+    },
+    {
+      "name": "Confluent",
+      "slug": "confluent",
+      "file": "companies/confluent.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 17
+    },
+    {
+      "name": "Coupang",
+      "slug": "coupang",
+      "file": "companies/coupang.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 90
+    },
+    {
+      "name": "Coursera",
+      "slug": "coursera",
+      "file": "companies/coursera.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Criteo",
+      "slug": "criteo",
+      "file": "companies/criteo.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 21
+    },
+    {
+      "name": "CrowdStrike",
+      "slug": "crowdstrike",
+      "file": "companies/crowdstrike.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 23
+    },
+    {
+      "name": "Cruise",
+      "slug": "cruise",
+      "file": "companies/cruise.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "CureFit",
+      "slug": "curefit",
+      "file": "companies/curefit.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "DE Shaw",
+      "slug": "de-shaw",
+      "file": "companies/de-shaw.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 198
+    },
+    {
+      "name": "DP world",
+      "slug": "dp-world",
+      "file": "companies/dp-world.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 21
+    },
+    {
+      "name": "DRW",
+      "slug": "drw",
+      "file": "companies/drw.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Darwinbox",
+      "slug": "darwinbox",
+      "file": "companies/darwinbox.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "file": "companies/databricks.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 53
+    },
+    {
+      "name": "Datadog",
+      "slug": "datadog",
+      "file": "companies/datadog.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Dataminr",
+      "slug": "dataminr",
+      "file": "companies/dataminr.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Delhivery",
+      "slug": "delhivery",
+      "file": "companies/delhivery.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Deliveroo",
+      "slug": "deliveroo",
+      "file": "companies/deliveroo.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Dell",
+      "slug": "dell",
+      "file": "companies/dell.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 27
+    },
+    {
+      "name": "Deloitte",
+      "slug": "deloitte",
+      "file": "companies/deloitte.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 81
+    },
+    {
+      "name": "DeltaX",
+      "slug": "deltax",
+      "file": "companies/deltax.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Deutsche Bank",
+      "slug": "deutsche-bank",
+      "file": "companies/deutsche-bank.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 28
+    },
+    {
+      "name": "DevRev",
+      "slug": "devrev",
+      "file": "companies/devrev.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "Devsinc",
+      "slug": "devsinc",
+      "file": "companies/devsinc.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Directi",
+      "slug": "directi",
+      "file": "companies/directi.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Disney",
+      "slug": "disney",
+      "file": "companies/disney.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Docusign",
+      "slug": "docusign",
+      "file": "companies/docusign.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 53
+    },
+    {
+      "name": "DoorDash",
+      "slug": "doordash",
+      "file": "companies/doordash.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 133
+    },
+    {
+      "name": "Dream11",
+      "slug": "dream11",
+      "file": "companies/dream11.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Dropbox",
+      "slug": "dropbox",
+      "file": "companies/dropbox.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Druva",
+      "slug": "druva",
+      "file": "companies/druva.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Dunzo",
+      "slug": "dunzo",
+      "file": "companies/dunzo.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Duolingo",
+      "slug": "duolingo",
+      "file": "companies/duolingo.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "EPAM Systems",
+      "slug": "epam-systems",
+      "file": "companies/epam-systems.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 108
+    },
+    {
+      "name": "EY",
+      "slug": "ey",
+      "file": "companies/ey.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "EarnIn",
+      "slug": "earnin",
+      "file": "companies/earnin.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Edelweiss Group",
+      "slug": "edelweiss-group",
+      "file": "companies/edelweiss-group.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Epic Systems",
+      "slug": "epic-systems",
+      "file": "companies/epic-systems.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 33
+    },
+    {
+      "name": "Expedia",
+      "slug": "expedia",
+      "file": "companies/expedia.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 117
+    },
+    {
+      "name": "FPT",
+      "slug": "fpt",
+      "file": "companies/fpt.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "FactSet",
+      "slug": "factset",
+      "file": "companies/factset.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Faire",
+      "slug": "faire",
+      "file": "companies/faire.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "Fidelity",
+      "slug": "fidelity",
+      "file": "companies/fidelity.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Fiverr",
+      "slug": "fiverr",
+      "file": "companies/fiverr.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Flexera",
+      "slug": "flexera",
+      "file": "companies/flexera.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Flexport",
+      "slug": "flexport",
+      "file": "companies/flexport.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "Flipkart",
+      "slug": "flipkart",
+      "file": "companies/flipkart.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 182
+    },
+    {
+      "name": "Fortinet",
+      "slug": "fortinet",
+      "file": "companies/fortinet.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Freecharge",
+      "slug": "freecharge",
+      "file": "companies/freecharge.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "FreshWorks",
+      "slug": "freshworks",
+      "file": "companies/freshworks.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 18
+    },
+    {
+      "name": "GE Digital",
+      "slug": "ge-digital",
+      "file": "companies/ge-digital.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "GE Healthcare",
+      "slug": "ge-healthcare",
+      "file": "companies/ge-healthcare.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "GSA Capital",
+      "slug": "gsa-capital",
+      "file": "companies/gsa-capital.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "GSN Games",
+      "slug": "gsn-games",
+      "file": "companies/gsn-games.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Gameskraft",
+      "slug": "gameskraft",
+      "file": "companies/gameskraft.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Garmin",
+      "slug": "garmin",
+      "file": "companies/garmin.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Geico",
+      "slug": "geico",
+      "file": "companies/geico.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 31
+    },
+    {
+      "name": "General Motors",
+      "slug": "general-motors",
+      "file": "companies/general-motors.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 27
+    },
+    {
+      "name": "GoDaddy",
+      "slug": "godaddy",
+      "file": "companies/godaddy.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Goldman Sachs",
+      "slug": "goldman-sachs",
+      "file": "companies/goldman-sachs.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 502
+    },
+    {
+      "name": "Google",
+      "slug": "google",
+      "file": "companies/google.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5635
+    },
+    {
+      "name": "Grab",
+      "slug": "grab",
+      "file": "companies/grab.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Grammarly",
+      "slug": "grammarly",
+      "file": "companies/grammarly.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 64
+    },
+    {
+      "name": "Groupon",
+      "slug": "groupon",
+      "file": "companies/groupon.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Groww",
+      "slug": "groww",
+      "file": "companies/groww.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Grubhub",
+      "slug": "grubhub",
+      "file": "companies/grubhub.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Guidewire",
+      "slug": "guidewire",
+      "file": "companies/guidewire.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "Gusto",
+      "slug": "gusto",
+      "file": "companies/gusto.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "HCL",
+      "slug": "hcl",
+      "file": "companies/hcl.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 38
+    },
+    {
+      "name": "HP",
+      "slug": "hp",
+      "file": "companies/hp.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "HPE",
+      "slug": "hpe",
+      "file": "companies/hpe.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "HSBC",
+      "slug": "hsbc",
+      "file": "companies/hsbc.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Harness",
+      "slug": "harness",
+      "file": "companies/harness.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "HashedIn",
+      "slug": "hashedin",
+      "file": "companies/hashedin.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 55
+    },
+    {
+      "name": "HiLabs",
+      "slug": "hilabs",
+      "file": "companies/hilabs.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Hive",
+      "slug": "hive",
+      "file": "companies/hive.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Honeywell",
+      "slug": "honeywell",
+      "file": "companies/honeywell.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Hotstar",
+      "slug": "hotstar",
+      "file": "companies/hotstar.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Houzz",
+      "slug": "houzz",
+      "file": "companies/houzz.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Huawei",
+      "slug": "huawei",
+      "file": "companies/huawei.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "Hubspot",
+      "slug": "hubspot",
+      "file": "companies/hubspot.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Hudson River Trading",
+      "slug": "hudson-river-trading",
+      "file": "companies/hudson-river-trading.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Hulu",
+      "slug": "hulu",
+      "file": "companies/hulu.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "IBM",
+      "slug": "ibm",
+      "file": "companies/ibm.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 337
+    },
+    {
+      "name": "IIT Bombay",
+      "slug": "iit-bombay",
+      "file": "companies/iit-bombay.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "IMC",
+      "slug": "imc",
+      "file": "companies/imc.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "IVP",
+      "slug": "ivp",
+      "file": "companies/ivp.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "IXL",
+      "slug": "ixl",
+      "file": "companies/ixl.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 31
+    },
+    {
+      "name": "InMobi",
+      "slug": "inmobi",
+      "file": "companies/inmobi.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 28
+    },
+    {
+      "name": "Indeed",
+      "slug": "indeed",
+      "file": "companies/indeed.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Info Edge",
+      "slug": "info-edge",
+      "file": "companies/info-edge.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "Infosys",
+      "slug": "infosys",
+      "file": "companies/infosys.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 581
+    },
+    {
+      "name": "Instacart",
+      "slug": "instacart",
+      "file": "companies/instacart.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 18
+    },
+    {
+      "name": "Intel",
+      "slug": "intel",
+      "file": "companies/intel.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 27
+    },
+    {
+      "name": "Intuit",
+      "slug": "intuit",
+      "file": "companies/intuit.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 108
+    },
+    {
+      "name": "Jane Street",
+      "slug": "jane-street",
+      "file": "companies/jane-street.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Jump Trading",
+      "slug": "jump-trading",
+      "file": "companies/jump-trading.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Juniper Networks",
+      "slug": "juniper-networks",
+      "file": "companies/juniper-networks.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Juspay",
+      "slug": "juspay",
+      "file": "companies/juspay.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 40
+    },
+    {
+      "name": "KLA",
+      "slug": "kla",
+      "file": "companies/kla.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 16
+    },
+    {
+      "name": "Kakao",
+      "slug": "kakao",
+      "file": "companies/kakao.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Karat",
+      "slug": "karat",
+      "file": "companies/karat.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "LINE",
+      "slug": "line",
+      "file": "companies/line.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "LTI",
+      "slug": "lti",
+      "file": "companies/lti.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 17
+    },
+    {
+      "name": "Larsen & Toubro",
+      "slug": "larsen-toubro",
+      "file": "companies/larsen-toubro.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Lendingkart Technologies",
+      "slug": "lendingkart-technologies",
+      "file": "companies/lendingkart-technologies.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Lenskart",
+      "slug": "lenskart",
+      "file": "companies/lenskart.json",
+      "periods": [
+        "6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Liftoff",
+      "slug": "liftoff",
+      "file": "companies/liftoff.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "LinkedIn",
+      "slug": "linkedin",
+      "file": "companies/linkedin.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 352
+    },
+    {
+      "name": "LiveRamp",
+      "slug": "liveramp",
+      "file": "companies/liveramp.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Lowe's",
+      "slug": "lowe-s",
+      "file": "companies/lowe-s.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Lucid",
+      "slug": "lucid",
+      "file": "companies/lucid.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Luxoft",
+      "slug": "luxoft",
+      "file": "companies/luxoft.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Lyft",
+      "slug": "lyft",
+      "file": "companies/lyft.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 51
+    },
+    {
+      "name": "MAQ Software",
+      "slug": "maq-software",
+      "file": "companies/maq-software.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Machine Zone",
+      "slug": "machine-zone",
+      "file": "companies/machine-zone.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "MakeMyTrip",
+      "slug": "makemytrip",
+      "file": "companies/makemytrip.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "Mapbox",
+      "slug": "mapbox",
+      "file": "companies/mapbox.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Mastercard",
+      "slug": "mastercard",
+      "file": "companies/mastercard.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 29
+    },
+    {
+      "name": "MathWorks",
+      "slug": "mathworks",
+      "file": "companies/mathworks.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 47
+    },
+    {
+      "name": "McKinsey",
+      "slug": "mckinsey",
+      "file": "companies/mckinsey.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Media.net",
+      "slug": "media-net",
+      "file": "companies/media-net.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 65
+    },
+    {
+      "name": "Meesho",
+      "slug": "meesho",
+      "file": "companies/meesho.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 69
+    },
+    {
+      "name": "Mercari",
+      "slug": "mercari",
+      "file": "companies/mercari.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Meta",
+      "slug": "meta",
+      "file": "companies/meta.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3182
+    },
+    {
+      "name": "Microsoft",
+      "slug": "microsoft",
+      "file": "companies/microsoft.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3171
+    },
+    {
+      "name": "Microstrategy",
+      "slug": "microstrategy",
+      "file": "companies/microstrategy.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 15
+    },
+    {
+      "name": "Millennium",
+      "slug": "millennium",
+      "file": "companies/millennium.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 19
+    },
+    {
+      "name": "MindTree",
+      "slug": "mindtree",
+      "file": "companies/mindtree.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Mindtickle",
+      "slug": "mindtickle",
+      "file": "companies/mindtickle.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Mitsogo",
+      "slug": "mitsogo",
+      "file": "companies/mitsogo.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Mixpanel",
+      "slug": "mixpanel",
+      "file": "companies/mixpanel.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Moengage",
+      "slug": "moengage",
+      "file": "companies/moengage.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Moloco",
+      "slug": "moloco",
+      "file": "companies/moloco.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 21
+    },
+    {
+      "name": "MongoDB",
+      "slug": "mongodb",
+      "file": "companies/mongodb.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 55
+    },
+    {
+      "name": "Morgan Stanley",
+      "slug": "morgan-stanley",
+      "file": "companies/morgan-stanley.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 110
+    },
+    {
+      "name": "Moveworks",
+      "slug": "moveworks",
+      "file": "companies/moveworks.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Myntra",
+      "slug": "myntra",
+      "file": "companies/myntra.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 33
+    },
+    {
+      "name": "NCR",
+      "slug": "ncr",
+      "file": "companies/ncr.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Nagarro",
+      "slug": "nagarro",
+      "file": "companies/nagarro.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "National Instruments",
+      "slug": "national-instruments",
+      "file": "companies/national-instruments.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "National Payments Corporation of India",
+      "slug": "national-payments-corporation-of-india",
+      "file": "companies/national-payments-corporation-of-india.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Navan",
+      "slug": "navan",
+      "file": "companies/navan.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Navi",
+      "slug": "navi",
+      "file": "companies/navi.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "NetApp",
+      "slug": "netapp",
+      "file": "companies/netapp.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 24
+    },
+    {
+      "name": "NetEase",
+      "slug": "netease",
+      "file": "companies/netease.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Netflix",
+      "slug": "netflix",
+      "file": "companies/netflix.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 58
+    },
+    {
+      "name": "Netskope",
+      "slug": "netskope",
+      "file": "companies/netskope.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Netsuite",
+      "slug": "netsuite",
+      "file": "companies/netsuite.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Nextdoor",
+      "slug": "nextdoor",
+      "file": "companies/nextdoor.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Niantic",
+      "slug": "niantic",
+      "file": "companies/niantic.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Nielsen",
+      "slug": "nielsen",
+      "file": "companies/nielsen.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Nike",
+      "slug": "nike",
+      "file": "companies/nike.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Nokia",
+      "slug": "nokia",
+      "file": "companies/nokia.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "Nordstrom",
+      "slug": "nordstrom",
+      "file": "companies/nordstrom.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Nuro",
+      "slug": "nuro",
+      "file": "companies/nuro.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Nutanix",
+      "slug": "nutanix",
+      "file": "companies/nutanix.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 129
+    },
+    {
+      "name": "Nvidia",
+      "slug": "nvidia",
+      "file": "companies/nvidia.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 272
+    },
+    {
+      "name": "Nykaa",
+      "slug": "nykaa",
+      "file": "companies/nykaa.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "OKX",
+      "slug": "okx",
+      "file": "companies/okx.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Odoo",
+      "slug": "odoo",
+      "file": "companies/odoo.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Okta",
+      "slug": "okta",
+      "file": "companies/okta.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 42
+    },
+    {
+      "name": "Ola Cabs",
+      "slug": "ola-cabs",
+      "file": "companies/ola-cabs.json",
+      "periods": [
+        "30 days"
+      ],
+      "problemCount": 24
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "file": "companies/openai.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 40
+    },
+    {
+      "name": "Optiver",
+      "slug": "optiver",
+      "file": "companies/optiver.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 18
+    },
+    {
+      "name": "Optum",
+      "slug": "optum",
+      "file": "companies/optum.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Oracle",
+      "slug": "oracle",
+      "file": "companies/oracle.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 569
+    },
+    {
+      "name": "Otter.ai",
+      "slug": "otter-ai",
+      "file": "companies/otter-ai.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Ozon",
+      "slug": "ozon",
+      "file": "companies/ozon.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 25
+    },
+    {
+      "name": "Palo Alto Networks",
+      "slug": "palo-alto-networks",
+      "file": "companies/palo-alto-networks.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 96
+    },
+    {
+      "name": "Patreon",
+      "slug": "patreon",
+      "file": "companies/patreon.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "PayPal",
+      "slug": "paypal",
+      "file": "companies/paypal.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 173
+    },
+    {
+      "name": "PayPay",
+      "slug": "paypay",
+      "file": "companies/paypay.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 15
+    },
+    {
+      "name": "PayU",
+      "slug": "payu",
+      "file": "companies/payu.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Paycom",
+      "slug": "paycom",
+      "file": "companies/paycom.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Paytm",
+      "slug": "paytm",
+      "file": "companies/paytm.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 41
+    },
+    {
+      "name": "Peloton",
+      "slug": "peloton",
+      "file": "companies/peloton.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "PhonePe",
+      "slug": "phonepe",
+      "file": "companies/phonepe.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 180
+    },
+    {
+      "name": "Pinterest",
+      "slug": "pinterest",
+      "file": "companies/pinterest.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 95
+    },
+    {
+      "name": "Pocket Gems",
+      "slug": "pocket-gems",
+      "file": "companies/pocket-gems.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 15
+    },
+    {
+      "name": "Point72",
+      "slug": "point72",
+      "file": "companies/point72.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Pony.ai",
+      "slug": "pony-ai",
+      "file": "companies/pony-ai.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "PornHub",
+      "slug": "pornhub",
+      "file": "companies/pornhub.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Poshmark",
+      "slug": "poshmark",
+      "file": "companies/poshmark.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Postmates",
+      "slug": "postmates",
+      "file": "companies/postmates.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "PubMatic",
+      "slug": "pubmatic",
+      "file": "companies/pubmatic.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Publicis Sapient",
+      "slug": "publicis-sapient",
+      "file": "companies/publicis-sapient.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 15
+    },
+    {
+      "name": "Pure Storage",
+      "slug": "pure-storage",
+      "file": "companies/pure-storage.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 16
+    },
+    {
+      "name": "Pwc",
+      "slug": "pwc",
+      "file": "companies/pwc.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Qualcomm",
+      "slug": "qualcomm",
+      "file": "companies/qualcomm.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 103
+    },
+    {
+      "name": "Qualtrics",
+      "slug": "qualtrics",
+      "file": "companies/qualtrics.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Quora",
+      "slug": "quora",
+      "file": "companies/quora.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 25
+    },
+    {
+      "name": "RBC",
+      "slug": "rbc",
+      "file": "companies/rbc.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Rakuten",
+      "slug": "rakuten",
+      "file": "companies/rakuten.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Reddit",
+      "slug": "reddit",
+      "file": "companies/reddit.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Remitly",
+      "slug": "remitly",
+      "file": "companies/remitly.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Revolut",
+      "slug": "revolut",
+      "file": "companies/revolut.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Riot Games",
+      "slug": "riot-games",
+      "file": "companies/riot-games.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Ripple",
+      "slug": "ripple",
+      "file": "companies/ripple.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Rippling",
+      "slug": "rippling",
+      "file": "companies/rippling.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 63
+    },
+    {
+      "name": "Rivian",
+      "slug": "rivian",
+      "file": "companies/rivian.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 16
+    },
+    {
+      "name": "Robinhood",
+      "slug": "robinhood",
+      "file": "companies/robinhood.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 24
+    },
+    {
+      "name": "Roblox",
+      "slug": "roblox",
+      "file": "companies/roblox.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 124
+    },
+    {
+      "name": "Rokt",
+      "slug": "rokt",
+      "file": "companies/rokt.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Roku",
+      "slug": "roku",
+      "file": "companies/roku.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 33
+    },
+    {
+      "name": "Rubrik",
+      "slug": "rubrik",
+      "file": "companies/rubrik.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 56
+    },
+    {
+      "name": "SAP",
+      "slug": "sap",
+      "file": "companies/sap.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 62
+    },
+    {
+      "name": "SIG",
+      "slug": "sig",
+      "file": "companies/sig.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "SOTI",
+      "slug": "soti",
+      "file": "companies/soti.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Salesforce",
+      "slug": "salesforce",
+      "file": "companies/salesforce.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 385
+    },
+    {
+      "name": "Samsara",
+      "slug": "samsara",
+      "file": "companies/samsara.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Samsung",
+      "slug": "samsung",
+      "file": "companies/samsung.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 93
+    },
+    {
+      "name": "Scale AI",
+      "slug": "scale-ai",
+      "file": "companies/scale-ai.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Sentry",
+      "slug": "sentry",
+      "file": "companies/sentry.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "ServiceNow",
+      "slug": "servicenow",
+      "file": "companies/servicenow.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 124
+    },
+    {
+      "name": "ShareChat",
+      "slug": "sharechat",
+      "file": "companies/sharechat.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Shopee",
+      "slug": "shopee",
+      "file": "companies/shopee.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Shopify",
+      "slug": "shopify",
+      "file": "companies/shopify.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Siemens",
+      "slug": "siemens",
+      "file": "companies/siemens.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 41
+    },
+    {
+      "name": "Sigmoid",
+      "slug": "sigmoid",
+      "file": "companies/sigmoid.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 28
+    },
+    {
+      "name": "Slice",
+      "slug": "slice",
+      "file": "companies/slice.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Smartsheet",
+      "slug": "smartsheet",
+      "file": "companies/smartsheet.json",
+      "periods": [
+        "6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Snap",
+      "slug": "snap",
+      "file": "companies/snap.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 146
+    },
+    {
+      "name": "Snapdeal",
+      "slug": "snapdeal",
+      "file": "companies/snapdeal.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Snowflake",
+      "slug": "snowflake",
+      "file": "companies/snowflake.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 204
+    },
+    {
+      "name": "SoFi",
+      "slug": "sofi",
+      "file": "companies/sofi.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 26
+    },
+    {
+      "name": "Societe Generale",
+      "slug": "societe-generale",
+      "file": "companies/societe-generale.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Softwire",
+      "slug": "softwire",
+      "file": "companies/softwire.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Sony",
+      "slug": "sony",
+      "file": "companies/sony.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "SoundHound",
+      "slug": "soundhound",
+      "file": "companies/soundhound.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Splunk",
+      "slug": "splunk",
+      "file": "companies/splunk.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 16
+    },
+    {
+      "name": "Spotify",
+      "slug": "spotify",
+      "file": "companies/spotify.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 33
+    },
+    {
+      "name": "Sprinklr",
+      "slug": "sprinklr",
+      "file": "companies/sprinklr.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 73
+    },
+    {
+      "name": "Squarepoint Capital",
+      "slug": "squarepoint-capital",
+      "file": "companies/squarepoint-capital.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 66
+    },
+    {
+      "name": "Squarespace",
+      "slug": "squarespace",
+      "file": "companies/squarespace.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "StackAdapt",
+      "slug": "stackadapt",
+      "file": "companies/stackadapt.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Stackline",
+      "slug": "stackline",
+      "file": "companies/stackline.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "file": "companies/stripe.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "Sumo Logic",
+      "slug": "sumo-logic",
+      "file": "companies/sumo-logic.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Swiggy",
+      "slug": "swiggy",
+      "file": "companies/swiggy.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 70
+    },
+    {
+      "name": "Synopsys",
+      "slug": "synopsys",
+      "file": "companies/synopsys.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Tanium",
+      "slug": "tanium",
+      "file": "companies/tanium.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Target",
+      "slug": "target",
+      "file": "companies/target.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Tech Mahindra",
+      "slug": "tech-mahindra",
+      "file": "companies/tech-mahindra.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Tekion",
+      "slug": "tekion",
+      "file": "companies/tekion.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 51
+    },
+    {
+      "name": "Tencent",
+      "slug": "tencent",
+      "file": "companies/tencent.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Teradata",
+      "slug": "teradata",
+      "file": "companies/teradata.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 23
+    },
+    {
+      "name": "Tesco",
+      "slug": "tesco",
+      "file": "companies/tesco.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Tesla",
+      "slug": "tesla",
+      "file": "companies/tesla.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 81
+    },
+    {
+      "name": "Texas Instruments",
+      "slug": "texas-instruments",
+      "file": "companies/texas-instruments.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "The Trade Desk",
+      "slug": "the-trade-desk",
+      "file": "companies/the-trade-desk.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Thomson Reuters",
+      "slug": "thomson-reuters",
+      "file": "companies/thomson-reuters.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "ThoughtWorks",
+      "slug": "thoughtworks",
+      "file": "companies/thoughtworks.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "ThousandEyes",
+      "slug": "thousandeyes",
+      "file": "companies/thousandeyes.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Tiger Analytics",
+      "slug": "tiger-analytics",
+      "file": "companies/tiger-analytics.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "TikTok",
+      "slug": "tiktok",
+      "file": "companies/tiktok.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 651
+    },
+    {
+      "name": "Tinder",
+      "slug": "tinder",
+      "file": "companies/tinder.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "Tinkoff",
+      "slug": "tinkoff",
+      "file": "companies/tinkoff.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 34
+    },
+    {
+      "name": "Toast",
+      "slug": "toast",
+      "file": "companies/toast.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Toptal",
+      "slug": "toptal",
+      "file": "companies/toptal.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Tower Research Capital",
+      "slug": "tower-research-capital",
+      "file": "companies/tower-research-capital.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Trexquant",
+      "slug": "trexquant",
+      "file": "companies/trexquant.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Trilogy",
+      "slug": "trilogy",
+      "file": "companies/trilogy.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "Tripadvisor",
+      "slug": "tripadvisor",
+      "file": "companies/tripadvisor.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "TuSimple",
+      "slug": "tusimple",
+      "file": "companies/tusimple.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Turing",
+      "slug": "turing",
+      "file": "companies/turing.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 55
+    },
+    {
+      "name": "Turvo",
+      "slug": "turvo",
+      "file": "companies/turvo.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Twilio",
+      "slug": "twilio",
+      "file": "companies/twilio.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Twitch",
+      "slug": "twitch",
+      "file": "companies/twitch.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Two Sigma",
+      "slug": "two-sigma",
+      "file": "companies/two-sigma.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 31
+    },
+    {
+      "name": "UBS",
+      "slug": "ubs",
+      "file": "companies/ubs.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "UKG",
+      "slug": "ukg",
+      "file": "companies/ukg.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "USAA",
+      "slug": "usaa",
+      "file": "companies/usaa.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Uber",
+      "slug": "uber",
+      "file": "companies/uber.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 610
+    },
+    {
+      "name": "UiPath",
+      "slug": "uipath",
+      "file": "companies/uipath.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 22
+    },
+    {
+      "name": "Unity",
+      "slug": "unity",
+      "file": "companies/unity.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "Upstart",
+      "slug": "upstart",
+      "file": "companies/upstart.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "Urban Company",
+      "slug": "urban-company",
+      "file": "companies/urban-company.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "VK",
+      "slug": "vk",
+      "file": "companies/vk.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 24
+    },
+    {
+      "name": "VMware",
+      "slug": "vmware",
+      "file": "companies/vmware.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Valve",
+      "slug": "valve",
+      "file": "companies/valve.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Veeva Systems",
+      "slug": "veeva-systems",
+      "file": "companies/veeva-systems.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Verily",
+      "slug": "verily",
+      "file": "companies/verily.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Veritas",
+      "slug": "veritas",
+      "file": "companies/veritas.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Verkada",
+      "slug": "verkada",
+      "file": "companies/verkada.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 34
+    },
+    {
+      "name": "Vimeo",
+      "slug": "vimeo",
+      "file": "companies/vimeo.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Virtu Financial",
+      "slug": "virtu-financial",
+      "file": "companies/virtu-financial.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 20
+    },
+    {
+      "name": "Virtusa",
+      "slug": "virtusa",
+      "file": "companies/virtusa.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 11
+    },
+    {
+      "name": "Visa",
+      "slug": "visa",
+      "file": "companies/visa.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 292
+    },
+    {
+      "name": "Walmart Labs",
+      "slug": "walmart-labs",
+      "file": "companies/walmart-labs.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 267
+    },
+    {
+      "name": "Warnermedia",
+      "slug": "warnermedia",
+      "file": "companies/warnermedia.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "Wayfair",
+      "slug": "wayfair",
+      "file": "companies/wayfair.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 24
+    },
+    {
+      "name": "Waymo",
+      "slug": "waymo",
+      "file": "companies/waymo.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 57
+    },
+    {
+      "name": "WeRide",
+      "slug": "weride",
+      "file": "companies/weride.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 19
+    },
+    {
+      "name": "Wealthfront",
+      "slug": "wealthfront",
+      "file": "companies/wealthfront.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "Wells Fargo",
+      "slug": "wells-fargo",
+      "file": "companies/wells-fargo.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 40
+    },
+    {
+      "name": "Western Digital",
+      "slug": "western-digital",
+      "file": "companies/western-digital.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Whatnot",
+      "slug": "whatnot",
+      "file": "companies/whatnot.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 25
+    },
+    {
+      "name": "Wipro",
+      "slug": "wipro",
+      "file": "companies/wipro.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 34
+    },
+    {
+      "name": "Wise",
+      "slug": "wise",
+      "file": "companies/wise.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Wish",
+      "slug": "wish",
+      "file": "companies/wish.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Wissen Technology",
+      "slug": "wissen-technology",
+      "file": "companies/wissen-technology.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 21
+    },
+    {
+      "name": "Wix",
+      "slug": "wix",
+      "file": "companies/wix.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 66
+    },
+    {
+      "name": "Workday",
+      "slug": "workday",
+      "file": "companies/workday.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 10
+    },
+    {
+      "name": "Works Applications",
+      "slug": "works-applications",
+      "file": "companies/works-applications.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "WorldQuant",
+      "slug": "worldquant",
+      "file": "companies/worldquant.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 7
+    },
+    {
+      "name": "X",
+      "slug": "x",
+      "file": "companies/x.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 54
+    },
+    {
+      "name": "Yahoo",
+      "slug": "yahoo",
+      "file": "companies/yahoo.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 42
+    },
+    {
+      "name": "Yandex",
+      "slug": "yandex",
+      "file": "companies/yandex.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 265
+    },
+    {
+      "name": "Yelp",
+      "slug": "yelp",
+      "file": "companies/yelp.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 31
+    },
+    {
+      "name": "ZS Associates",
+      "slug": "zs-associates",
+      "file": "companies/zs-associates.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "ZScaler",
+      "slug": "zscaler",
+      "file": "companies/zscaler.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 27
+    },
+    {
+      "name": "Zalando",
+      "slug": "zalando",
+      "file": "companies/zalando.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "Zendesk",
+      "slug": "zendesk",
+      "file": "companies/zendesk.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Zenefits",
+      "slug": "zenefits",
+      "file": "companies/zenefits.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 21
+    },
+    {
+      "name": "Zepto",
+      "slug": "zepto",
+      "file": "companies/zepto.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "Zeta",
+      "slug": "zeta",
+      "file": "companies/zeta.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 53
+    },
+    {
+      "name": "ZipRecruiter",
+      "slug": "ziprecruiter",
+      "file": "companies/ziprecruiter.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Zluri",
+      "slug": "zluri",
+      "file": "companies/zluri.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "Zoho",
+      "slug": "zoho",
+      "file": "companies/zoho.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 282
+    },
+    {
+      "name": "Zomato",
+      "slug": "zomato",
+      "file": "companies/zomato.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 54
+    },
+    {
+      "name": "Zoom",
+      "slug": "zoom",
+      "file": "companies/zoom.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "Zoox",
+      "slug": "zoox",
+      "file": "companies/zoox.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 12
+    },
+    {
+      "name": "Zopsmart",
+      "slug": "zopsmart",
+      "file": "companies/zopsmart.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 29
+    },
+    {
+      "name": "Zynga",
+      "slug": "zynga",
+      "file": "companies/zynga.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "athenahealth",
+      "slug": "athenahealth",
+      "file": "companies/athenahealth.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 9
+    },
+    {
+      "name": "blinkit",
+      "slug": "blinkit",
+      "file": "companies/blinkit.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 6
+    },
+    {
+      "name": "carwale",
+      "slug": "carwale",
+      "file": "companies/carwale.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "ciena",
+      "slug": "ciena",
+      "file": "companies/ciena.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 5
+    },
+    {
+      "name": "eBay",
+      "slug": "ebay",
+      "file": "companies/ebay.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 126
+    },
+    {
+      "name": "fourkites",
+      "slug": "fourkites",
+      "file": "companies/fourkites.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 3
+    },
+    {
+      "name": "instabase",
+      "slug": "instabase",
+      "file": "companies/instabase.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 4
+    },
+    {
+      "name": "jio",
+      "slug": "jio",
+      "file": "companies/jio.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 8
+    },
+    {
+      "name": "josh technology",
+      "slug": "josh-technology",
+      "file": "companies/josh-technology.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 68
+    },
+    {
+      "name": "opentext",
+      "slug": "opentext",
+      "file": "companies/opentext.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 13
+    },
+    {
+      "name": "oyo",
+      "slug": "oyo",
+      "file": "companies/oyo.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 16
+    },
+    {
+      "name": "peak6",
+      "slug": "peak6",
+      "file": "companies/peak6.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "persistent systems",
+      "slug": "persistent-systems",
+      "file": "companies/persistent-systems.json",
+      "periods": [
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "razorpay",
+      "slug": "razorpay",
+      "file": "companies/razorpay.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 18
+    },
+    {
+      "name": "redbus",
+      "slug": "redbus",
+      "file": "companies/redbus.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    },
+    {
+      "name": "smartnews",
+      "slug": "smartnews",
+      "file": "companies/smartnews.json",
+      "periods": [
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 2
+    },
+    {
+      "name": "tcs",
+      "slug": "tcs",
+      "file": "companies/tcs.json",
+      "periods": [
+        "30 days",
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 590
+    },
+    {
+      "name": "thoughtspot",
+      "slug": "thoughtspot",
+      "file": "companies/thoughtspot.json",
+      "periods": [
+        "3 months",
+        "6 months",
+        "More than 6 months",
+        "All time"
+      ],
+      "problemCount": 14
+    },
+    {
+      "name": "zeta suite",
+      "slug": "zeta-suite",
+      "file": "companies/zeta-suite.json",
+      "periods": [
+        "All time"
+      ],
+      "problemCount": 1
+    }
+  ]
+}
